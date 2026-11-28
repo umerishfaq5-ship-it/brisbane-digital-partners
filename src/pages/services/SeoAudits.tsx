@@ -15,7 +15,7 @@ import LocationLinksStrip from "@/components/LocationLinksStrip";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
 
 const service = {
-  title: "SEO Audits & Strategy",
+  title: "Technical SEO Audit Brisbane",
   headline: "Get found by the people actively searching for what you offer",
   description: "Our comprehensive SEO audits uncover exactly what's holding your website back. We analyse your technical setup, content, keywords, and competition — then build a clear, prioritised strategy to improve your rankings.",
   longDescription: "Search engine optimisation isn't guesswork — it's a systematic, data-driven process. We combine deep technical expertise with a thorough understanding of how Australians search online to deliver strategies that actually move the needle. Every recommendation is backed by evidence and comes with a clear expected impact, so you always know exactly what we're doing and why.",
@@ -61,7 +61,7 @@ const SeoAudits = () => {
   return (
     <Layout>
       <SEO
-        title="SEO Audits & Strategy for Australian Businesses"
+        title="Technical SEO Audit Brisbane & Australia"
         description="Comprehensive SEO audits and technical strategy for Australian businesses. Data-driven growth, transparent reporting, and real search engine rankings."
         canonical="/services/seo-audits"
         faqs={service.faqs}

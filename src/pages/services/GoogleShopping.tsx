@@ -13,7 +13,7 @@ import LocationLinksStrip from "@/components/LocationLinksStrip";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
 
 const service = {
-  title: "Google Shopping Management",
+  title: "Google Shopping Management Brisbane & Australia",
   headline: "Product Ads That Put Your Inventory in Front of Buyers.",
   description: "Google Shopping management for Australian eCommerce stores — product feed optimisation, ROAS-focused bidding, and Shopping campaign strategy that drives real sales.",
   longDescription: "Google Shopping Ads (now called Performance Max Shopping) display your products directly in Google search results with an image, price, and store name — capturing buyers at the highest-intent moment of the purchase journey. Unlike search ads, Shopping Ads target by product data, not keywords, which means your feed quality is everything. We manage your Merchant Center, optimise your product feed, structure your campaigns for maximum ROAS, and continuously test bids, audiences, and creative to keep your cost-per-sale profitable.",
@@ -47,7 +47,7 @@ const service = {
 const GoogleShopping = () => (
   <Layout>
     <SEO
-      title="Google Shopping Management Australia — Google Shopping Ads Agency"
+      title="Google Shopping Ads Brisbane & Australia"
       description="Expert Google Shopping management for Australian eCommerce stores. Product feed optimisation, ROAS-focused campaigns, and Merchant Center management that drives real sales."
       canonical="/services/google-shopping"
       faqs={service.faqs}

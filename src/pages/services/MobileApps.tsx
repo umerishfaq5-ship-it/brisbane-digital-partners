@@ -14,7 +14,7 @@ import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/compone
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title: "Mobile App Development",
+  title: "Mobile App & React Native Developers Brisbane",
   headline: "High-performance iOS and Android apps — one codebase, zero compromise",
   description: "Using React Native, we build cross-platform mobile applications that feel truly native on both iOS and Android. From concept to App Store, we handle the entire journey with technical depth and a premium eye for detail.",
   longDescription: "Building a mobile app shouldn't mean paying for two entirely separate development projects. With React Native, we create a single codebase that runs beautifully on both platforms with native-like performance and smooth animations. Our team has shipped real apps to real users — fitness platforms, social networks, and job marketplaces — and we bring that hands-on experience to every new project.",

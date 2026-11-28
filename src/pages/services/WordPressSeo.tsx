@@ -13,7 +13,7 @@ import LocationLinksStrip from "@/components/LocationLinksStrip";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
 
 const service = {
-  title: "WordPress SEO Services",
+  title: "WordPress SEO Brisbane",
   headline: "Turn Your WordPress Site Into a Ranking Machine.",
   description: "WordPress powers 43% of the web — but a default install is nowhere near SEO-ready. We configure, optimise, and build the technical and content foundation that gets WordPress sites to page 1.",
   longDescription: "WordPress is the world's most popular CMS, but its out-of-the-box SEO capability is limited. Without the right technical configuration, plugin setup, site architecture, and content strategy, your WordPress site will struggle against competitors who've invested in proper optimisation. Our WordPress SEO service covers every layer — from server configuration and Core Web Vitals to keyword strategy and content cluster building.",
@@ -58,7 +58,7 @@ const WordPressSeo = () => {
   return (
     <Layout>
       <SEO
-        title="WordPress SEO Services Australia — Rank Your WordPress Site"
+        title="WordPress SEO Brisbane & Australia"
         description="Expert WordPress SEO for Australian businesses. We optimise WordPress sites for speed, technical SEO, content strategy, and ranking growth — with full Yoast/RankMath configuration."
         canonical="/services/wordpress-seo"
         faqs={service.faqs}

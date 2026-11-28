@@ -47,7 +47,7 @@ const service = {
 const LinkedInAds = () => (
   <Layout>
     <SEO
-      title="LinkedIn Ads Agency Brisbane | LinkedIn Advertising"
+      title="LinkedIn Ads Agency Brisbane & Australia"
       description="LinkedIn Ads management for Australian B2B businesses. Precise job title, company, and industry targeting that generates pipeline-quality leads from decision-makers."
       canonical="/services/linkedin-ads"
       faqs={service.faqs}

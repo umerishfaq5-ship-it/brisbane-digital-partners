@@ -176,6 +176,39 @@ const NdisDigitalMarketing = () => (
       </div>
     </section>
 
+    {/* -- Advertising rules -- */}
+    <section aria-labelledby="ndis-rules-heading" className="py-24 bg-muted/30">
+      <div className="container max-w-4xl">
+        <h2 id="ndis-rules-heading" className="font-heading font-bold text-3xl mb-4 text-foreground">What an NDIS provider can and can't say in advertising</h2>
+        <p className="text-muted-foreground leading-relaxed mb-8">NDIS providers must follow the NDIS Code of Conduct and Australian Consumer Law in everything they publish, including websites, Google Ads and social posts. This is how we write for providers. It is general guidance, not legal advice; check the NDIS Commission's current guidance for your situation.</p>
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="p-6 rounded-2xl border border-border bg-card">
+            <h3 className="font-heading font-bold text-lg mb-3 text-foreground">You can say</h3>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>✓ Which supports you provide and in which suburbs</li>
+              <li>✓ That you are a registered provider, with your registration number, if you are</li>
+              <li>✓ Which plan types you accept: self, plan and agency managed</li>
+              <li>✓ Who your team is, their qualifications and languages spoken</li>
+              <li>✓ How to make an enquiry and what happens next</li>
+              <li>✓ Reviews people chose to leave on Google, unedited</li>
+            </ul>
+          </div>
+          <div className="p-6 rounded-2xl border border-border bg-card">
+            <h3 className="font-heading font-bold text-lg mb-3 text-foreground">Don't say</h3>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>✗ Promises of outcomes ("we will get you more funding")</li>
+              <li>✗ Gifts, vouchers or cash for signing up or switching provider</li>
+              <li>✗ "Best" or "number one" provider claims you can't prove</li>
+              <li>✗ Anything that suggests the NDIA endorses or recommends you</li>
+              <li>✗ The NDIS logo used as if it were your own branding</li>
+              <li>✗ Pressure tactics aimed at participants or their families</li>
+            </ul>
+          </div>
+        </div>
+        <p className="text-muted-foreground leading-relaxed mt-8">The same care applies to where we send people: every ad and Google listing points to a page that states plainly what you offer. See how that looks on our <Link to="/demos/brightpath-support/" className="text-accent font-semibold underline underline-offset-4">BrightPath Support concept site</Link>, or read about <Link to="/locations/logan-seo/" className="text-accent font-semibold underline underline-offset-4">SEO for Logan providers</Link>.</p>
+      </div>
+    </section>
+
     {/* -- Process -- */}
     <section className="py-24">
       <div className="container">

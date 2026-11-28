@@ -13,7 +13,7 @@ import LocationLinksStrip from "@/components/LocationLinksStrip";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
 
 const service = {
-  title: "Link Building Services",
+  title: "Ethical Link Building Services",
   headline: "Build the Authority Google Rewards.",
   description: "Backlinks remain the #1 off-page ranking factor. Our link building service secures high-quality, relevant links from Australian and international websites — the ethical way, with full transparency.",
   longDescription: "Google uses backlinks as votes of confidence. The more high-quality sites link to yours, the more authoritative Google considers your site to be. But not all links are equal — a single link from a respected industry publication is worth more than 1,000 low-quality directory links. Our link building service focuses exclusively on quality: relevant, editorial links from real websites with real traffic.",
@@ -58,7 +58,7 @@ const LinkBuilding = () => {
   return (
     <Layout>
       <SEO
-        title="Link Building Agency Australia | Ethical Backlinks"
+        title="Link Building Australia & Brisbane"
         description="Build the domain authority your rankings need. Our link building service secures editorial backlinks from high-quality Australian and international websites."
         canonical="/services/link-building"
         faqs={service.faqs}
@@ -106,7 +106,7 @@ const LinkBuilding = () => {
         <div className="container max-w-5xl">
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-20">
             <div className="lg:col-span-3 prose prose-lg dark:prose-invert">
-              <h2 id="why-need-heading" className="font-heading font-bold text-3xl mb-6 text-foreground">Why Backlinks Still Drive Rankings</h2>
+              <h2 id="why-need-heading" className="font-heading font-bold text-3xl mb-6 text-foreground">Backlink building service for Australian businesses</h2>
               <p className="text-muted-foreground leading-relaxed">{service.longDescription}</p>
               <p className="text-muted-foreground leading-relaxed mt-4">
                 The GSC data from hundreds of Australian sites consistently shows one pattern: the pages that rank on page 1 have significantly more referring domains than those stuck on pages 5–10. No amount of on-page optimisation alone will overcome a major authority deficit.

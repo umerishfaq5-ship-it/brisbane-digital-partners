@@ -213,6 +213,9 @@ const WordPress = () => (
             <p className="text-muted-foreground leading-relaxed">
               {service.longDescription}
             </p>
+            <p className="text-muted-foreground leading-relaxed mt-4">
+              Already have a WordPress site that isn't ranking? See our <Link to="/services/wordpress-seo/" className="text-accent font-semibold underline underline-offset-4">WordPress SEO Brisbane</Link> service.
+            </p>
           </div>
 
           <motion.div

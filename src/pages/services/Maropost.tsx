@@ -69,7 +69,7 @@ const relatedServices = [
 const Maropost = () => (
   <Layout>
     <SEO
-      title="Neto & Maropost Commerce Cloud Agency Australia"
+      title="Neto (Maropost) Developer & Agency Australia"
       description="Neto / Maropost Commerce Cloud developers in Brisbane. Custom themes, multi-channel setup, 3PL integrations and migrations for Australian retailers. Free scoping call."
       canonical="/services/maropost-neto"
       faqs={service.faqs}

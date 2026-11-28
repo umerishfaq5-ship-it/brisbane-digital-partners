@@ -97,6 +97,7 @@ const Footer = () => (
               <li><Link to="/services/seo-packages/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">SEO Packages</Link></li>
               <li><Link to="/services/shopify-seo/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">Shopify SEO</Link></li>
               <li><Link to="/services/wordpress-seo/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">WordPress SEO</Link></li>
+              <li><Link to="/services/woocommerce-seo/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">WooCommerce SEO</Link></li>
               <li><Link to="/services/small-business-seo/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">Small Business SEO</Link></li>
             </ul>
           </nav>
@@ -120,6 +121,7 @@ const Footer = () => (
               <li><Link to="/services/shopify-development/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">Shopify Development</Link></li>
               <li><Link to="/services/woocommerce-development/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">WooCommerce Development</Link></li>
               <li><Link to="/services/bigcommerce-development/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">BigCommerce Development</Link></li>
+              <li><Link to="/services/magento-development/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">Magento Development</Link></li>
               <li><Link to="/services/maropost-neto/" className="opacity-60 hover:opacity-100 hover:text-accent transition-all duration-300">Maropost / Neto</Link></li>
             </ul>
           </nav>

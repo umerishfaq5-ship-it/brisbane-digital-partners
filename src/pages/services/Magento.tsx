@@ -12,7 +12,7 @@ import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/compone
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title:       "Magento Developers Brisbane",
+  title:       "Magento Developer Brisbane — Adobe Commerce Specialists",
   headline:    "Enterprise e-commerce — for businesses that have outgrown everything else",
   description: "Magento 2 (now Adobe Commerce) is the most powerful open-source e-commerce platform available — built for large product catalogues, complex B2B requirements, and enterprise-level customisation that no SaaS platform can match. We develop, migrate, and optimise Magento 2 stores for Australian businesses.",
   longDescription: "Magento 2 / Adobe Commerce is the right choice when you have thousands of SKUs, complex pricing rules across customer segments, multi-warehouse inventory management, or international markets requiring different catalogues and currency rules. It's not the platform for everyone — but for the right business, nothing else comes close. We deliver Magento 2 builds on Hyva themes (the modern, fast Magento frontend framework) and handle complex integrations with ERPs like SAP, MYOB Exo, and Pronto. We also handle Magento 1 to Magento 2 migrations and Magento to Shopify/BigCommerce migrations for businesses wanting to simplify.",
@@ -167,6 +167,16 @@ const Magento = () => (
             </motion.div>
           ))}
         </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="m2-support-heading" className="py-20 md:py-28 bg-muted/30">
+      <div className="container max-w-4xl">
+        <h2 id="m2-support-heading" className="font-heading font-bold text-3xl mb-6 text-foreground">Magento 2 upgrades and support</h2>
+        <p className="text-muted-foreground leading-relaxed">Most of our Magento work is not new builds. It is keeping an existing store safe and fast: applying Adobe security patches when they are released, moving stores from older 2.3 and 2.4.x versions to the current release, upgrading PHP and Elasticsearch/OpenSearch to supported versions, and replacing extensions that are no longer maintained. Each upgrade is done on a staging copy first, tested against checkout, shipping and payment, then released outside trading hours.</p>
+        <p className="text-muted-foreground leading-relaxed mt-4">Ongoing support covers bug fixes, speed work (full-page cache, image and index tuning, Hyva theme migration), new features, and integrations with MYOB, Xero, Pronto, Australia Post and 3PL warehouses. You deal with one developer who knows your store, not a ticket queue.</p>
+        <h3 className="font-heading font-bold text-xl mt-10 mb-3 text-foreground">Magento developer for Gold Coast businesses</h3>
+        <p className="text-muted-foreground leading-relaxed">We are in Eagleby, about 20 minutes north of Coomera on the M1, so Gold Coast retailers and wholesalers in Yatala, Ormeau, Helensvale, Southport and Burleigh can meet us in person. Surf, fashion and building-supply stores on the Coast often run large catalogues with trade pricing, which is exactly where Magento fits. If your store has outgrown its current developer, we can take over the codebase and start with a health check.</p>
       </div>
     </section>
 

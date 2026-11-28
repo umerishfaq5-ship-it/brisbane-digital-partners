@@ -40,7 +40,7 @@ const seoPricing = [
 export const areas: Record<string, Area> = {
   ipswich: {
     path: "/locations/ipswich-seo",
-    seoTitle: "SEO Ipswich | Local SEO for Ipswich & Springfield",
+    seoTitle: "SEO Ipswich | Local SEO Agency",
     description: "SEO for Ipswich, Springfield, Ripley and Redbank Plains businesses. Google Maps rankings, suburb pages and reviews. Packages from $750 a month. Based in nearby Eagleby.",
     h1: "SEO Ipswich",
     badge: "Ipswich, Springfield & Ripley",
@@ -90,7 +90,7 @@ export const areas: Record<string, Area> = {
   },
   toowoomba: {
     path: "/locations/toowoomba-seo",
-    seoTitle: "SEO Toowoomba | Local SEO for Darling Downs Businesses",
+    seoTitle: "SEO Toowoomba | Local SEO Agency",
     description: "SEO for Toowoomba and Darling Downs businesses: Google Maps rankings, service and suburb pages, reviews. Packages from $750 a month. Queensland-based, we work by phone and video.",
     h1: "SEO Toowoomba",
     badge: "Toowoomba & the Darling Downs",
@@ -140,9 +140,9 @@ export const areas: Record<string, Area> = {
   },
   webDesignLogan: {
     path: "/services/web-design-logan",
-    seoTitle: "Web Design Logan | Websites from $500 | Beenleigh & Springwood",
+    seoTitle: "Web Design Logan & Beenleigh",
     description: "Website design for Logan businesses from $500. Fast, mobile-first sites with click-to-call and quote forms, built in Eagleby for Beenleigh, Springwood and Browns Plains.",
-    h1: "Web Design Logan",
+    h1: "Web Design Logan & Beenleigh",
     badge: "Built in Eagleby, City of Logan",
     lead: "Small-business websites from $500, designed and built by a Logan local.",
     intro: [

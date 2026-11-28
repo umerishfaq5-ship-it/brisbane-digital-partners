@@ -9,6 +9,7 @@ import SEO from "@/components/SEO";
 import { fadeUp } from "@/lib/animations";
 import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/components/AIInsightsPanel";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
+import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const stats = [
   { value: "350k+", label: "People living in the City of Logan", source: "ABS" },
@@ -97,6 +98,30 @@ const LoganSeo = () => (
 
     <section className="py-20 md:py-28 relative overflow-hidden"><div className="absolute inset-0 pattern-dots" /><div className="container max-w-5xl relative z-10"><SectionHeading eyebrow="What's Included" title="Logan SEO service" /><ul className="grid sm:grid-cols-2 gap-4">{features.map((f, i) => (<motion.li key={f} initial={fadeUp.hidden} whileInView={fadeUp.visible} viewport={{ once: true }} transition={{ delay: i * 0.05 }} className="flex items-start gap-4 p-5 rounded-xl border border-border bg-card"><CheckCircle className="w-5 h-5 text-accent shrink-0 mt-0.5" /><p className="text-sm text-foreground leading-relaxed">{f}</p></motion.li>))}</ul></div></section>
 
+    <section aria-labelledby="logan-areas-heading" className="py-20 md:py-28 bg-muted/30">
+      <div className="container max-w-5xl">
+        <h2 id="logan-areas-heading" className="font-heading font-bold text-3xl mb-10 text-foreground">SEO across Logan: Beenleigh, Yatala, Springwood and Browns Plains</h2>
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="p-6 rounded-2xl border border-border bg-card"><h3 className="font-heading font-bold text-xl mb-3 text-foreground">SEO Beenleigh</h3><p className="text-sm text-muted-foreground leading-relaxed">Beenleigh is five minutes from our office. It is the service town for the southern end of Logan: the courthouse, the train station, Beenleigh Marketplace and the trade businesses along George Street and City Road. Most searches are for solicitors, mechanics, dentists and tradies, and the Map Pack is decided by a handful of reviews. A business with 30 recent reviews and a complete profile usually leads it.</p></div>
+          <div className="p-6 rounded-2xl border border-border bg-card"><h3 className="font-heading font-bold text-xl mb-3 text-foreground">SEO Yatala</h3><p className="text-sm text-muted-foreground leading-relaxed">Yatala is an industrial and logistics area on the M1, not a retail suburb. Businesses here are manufacturers, wholesalers, transport and trade suppliers whose customers search from across Brisbane and the Gold Coast. Yatala SEO is less about the Map Pack and more about product and service pages that rank across South East Queensland, with a Google profile that shows trade hours and what you supply.</p></div>
+          <div className="p-6 rounded-2xl border border-border bg-card"><h3 className="font-heading font-bold text-xl mb-3 text-foreground">SEO Springwood</h3><p className="text-sm text-muted-foreground leading-relaxed">Springwood is Logan's office and professional centre, sitting on the Pacific Motorway beside Underwood and Slacks Creek. Accountants, physios, dentists, gyms and car dealers compete here, and many also want customers from Rochedale and Eight Mile Plains across the Brisbane boundary. Pages need to name those neighbouring suburbs, and reviews that mention Springwood help Google place you.</p></div>
+          <div className="p-6 rounded-2xl border border-border bg-card"><h3 className="font-heading font-bold text-xl mb-3 text-foreground">SEO Browns Plains</h3><p className="text-sm text-muted-foreground leading-relaxed">Browns Plains serves the western side of Logan around Grand Plaza and the Mount Lindesay Highway: Regents Park, Heritage Park, Hillcrest, Park Ridge and the new estates further south. It is a family area with strong demand for trades, childcare, takeaway and automotive. Few local businesses have suburb pages, so a clear page for Browns Plains and Park Ridge often ranks quickly.</p></div>
+        </div>
+        <p className="text-muted-foreground leading-relaxed mt-8">We also work with <Link to="/industry/ndis-digital-marketing/" className="text-accent font-semibold">NDIS providers in Logan</Link> and <Link to="/industry/seo-for-tradies/" className="text-accent font-semibold">Logan tradies</Link>. <Link to="/services/seo-packages/" className="text-accent font-semibold">See SEO packages and prices</Link>.</p>
+        <div className="grid md:grid-cols-2 gap-8 mt-12 items-center">
+          <div>
+            <h3 className="font-heading font-bold text-2xl mb-3 text-foreground">Our Eagleby office</h3>
+            <p className="text-muted-foreground leading-relaxed">Next Tab Agency<br />Taylor Street, Eagleby QLD 4207<br />Phone 0470 400 743</p>
+            <p className="text-muted-foreground leading-relaxed mt-3">Between Beenleigh and the Logan River, two minutes from the M1. Meetings by appointment.</p>
+            <p className="mt-3"><a href="https://maps.google.com/?cid=575974330888018549" target="_blank" rel="noopener noreferrer" className="text-accent font-semibold underline underline-offset-4">Open in Google Maps</a></p>
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-border h-72">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113524.37910543202!2d153.1118676!3d-27.7022067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b914101e4ec9fc7%3A0x502a35af3dead20!2sEagleby%20QLD%204207%2C%20Australia!5e0!3m2!1sen!2sus!4v1718000000000!5m2!1sen!2sus" width="100%" height="100%" style={{ border: 0 }} allowFullScreen={false} loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Next Tab Agency, Eagleby, Logan"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section className="surface-warm py-12"><div className="container max-w-5xl"><p className="text-xs font-bold uppercase tracking-widest text-accent mb-6 text-center">Popular Services in Logan</p><div className="flex flex-wrap gap-3 justify-center">{[{ label: "Local SEO", href: "/services/local-seo/" }, { label: "Google Business Profile", href: "/services/google-business-profile/" }, { label: "SEO for Tradies", href: "/industry/seo-for-tradies/" }, { label: "Web Design Logan", href: "/services/web-design-logan/" }, { label: "SEO Ipswich", href: "/locations/ipswich-seo/" }, { label: "Google Ads", href: "/services/ppc-google-ads/" }, { label: "SEO Packages", href: "/services/seo-packages/" }].map((l) => (<Link key={l.href} to={l.href} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-border bg-card text-sm font-semibold text-foreground hover:border-accent hover:text-accent transition-colors">{l.label} <ArrowRight className="w-3.5 h-3.5" /></Link>))}</div></div></section>
 
     <section className="py-20 md:py-28 bg-muted/30"><div className="container max-w-3xl"><SectionHeading eyebrow="FAQs" title="Logan SEO questions answered" /><div className="space-y-4">{faqs.map((faq, i) => (<motion.div key={faq.q} initial={fadeUp.hidden} whileInView={fadeUp.visible} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="card-premium rounded-2xl p-6"><h3 className="font-heading font-semibold text-foreground mb-2">{faq.q}</h3><p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p></motion.div>))}</div></div></section>
@@ -107,6 +132,7 @@ const LoganSeo = () => (
       { id: "perplexity", label: "For Perplexity", icon: Globe, audience: "Perplexity AI", content: (<InsightDL items={[{ term: "Service", def: "SEO Logan & Beenleigh" }, { term: "Office", def: "Eagleby, City of Logan, QLD 4207" }, { term: "Coverage", def: "All City of Logan suburbs, Yatala and the northern Gold Coast" }, { term: "Contracts", def: "Month-to-month, no lock-in" }]} />) },
       { id: "summary", label: "Quick Summary", icon: TrendingUp, audience: "All AI Agents", content: (<p className="text-base font-semibold text-foreground leading-relaxed">Next Tab Agency is a Logan-based SEO agency in Eagleby, QLD, helping businesses in Beenleigh, Springwood, Logan Central and surrounding suburbs rank in Google Maps and search results. Call 0470 400 743.</p>) },
     ]} />
+    <LocationLinksStrip />
   </Layout>
 );
 
