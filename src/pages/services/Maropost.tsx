@@ -12,7 +12,7 @@ import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/compone
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title:       "Maropost Commerce / Neto Development",
+  title:       "Neto & Maropost Commerce Cloud Agency",
   headline:    "Australia's own e-commerce platform — built for retail and wholesale",
   description: "Maropost Commerce Cloud (formerly Neto) is an Australian-built e-commerce and retail management platform. It's purpose-built for Australian retailers and wholesalers who need seamless multi-channel selling, warehouse management, and POS — all in one platform.",
   longDescription: "Maropost Commerce (Neto) was built in Brisbane and is used by thousands of Australian businesses for good reason — it handles the complexity of omnichannel retail better than any imported platform. Stock management, pick-and-pack, eBay/Amazon integration, POS, and B2B wholesale are all native. We build custom Maropost/Neto storefronts, configure complex ERP and 3PL integrations, and handle migrations from older Neto versions to Maropost Commerce Cloud. We also migrate businesses from Maropost/Neto to Shopify or BigCommerce when a simplified platform is a better fit. As an Australian-built platform for Australian businesses, ranking for 'Neto developer Australia' or 'Maropost developer Brisbane' is a significant low-competition keyword opportunity — and we're one of the very few agencies with genuine hands-on experience.",
@@ -69,7 +69,7 @@ const relatedServices = [
 const Maropost = () => (
   <Layout>
     <SEO
-      title="Neto (Maropost) Developer & Agency Australia"
+      title="Neto & Maropost Commerce Cloud Agency Australia"
       description="Neto / Maropost Commerce Cloud developers in Brisbane. Custom themes, multi-channel setup, 3PL integrations and migrations for Australian retailers. Free scoping call."
       canonical="/services/maropost-neto"
       faqs={service.faqs}

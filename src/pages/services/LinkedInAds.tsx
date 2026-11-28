@@ -13,7 +13,7 @@ import LocationLinksStrip from "@/components/LocationLinksStrip";
 import LiveTeardownForm from "@/components/LiveTeardownForm";
 
 const service = {
-  title: "LinkedIn Advertising",
+  title: "LinkedIn Ads Agency Brisbane",
   headline: "Reach Decision-Makers Where They Work.",
   description: "LinkedIn Ads management for Australian B2B businesses — precise job title, company, and industry targeting that puts your offer in front of the right professionals.",
   longDescription: "LinkedIn is the only advertising platform where you can target by job title, seniority level, company size, industry, and professional skills simultaneously. For B2B businesses selling to marketing directors, CFOs, HR managers, or business owners, LinkedIn Ads delivers the most precise audience targeting available — with a professional context that's receptive to business offers. We manage your LinkedIn Ads strategy, creative, targeting, and lead generation campaigns to generate pipeline-quality B2B leads.",
@@ -47,7 +47,7 @@ const service = {
 const LinkedInAds = () => (
   <Layout>
     <SEO
-      title="LinkedIn Advertising Agency Australia | LinkedIn Ads"
+      title="LinkedIn Ads Agency Brisbane | LinkedIn Advertising"
       description="LinkedIn Ads management for Australian B2B businesses. Precise job title, company, and industry targeting that generates pipeline-quality leads from decision-makers."
       canonical="/services/linkedin-ads"
       faqs={service.faqs}

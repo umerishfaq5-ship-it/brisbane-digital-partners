@@ -12,7 +12,7 @@ import LiveTeardownForm from "@/components/LiveTeardownForm";
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title: "NDIS Digital Marketing Brisbane",
+  title: "NDIS Marketing Agency Brisbane",
   headline: "Help More Participants Find Your Services.",
   description: "Specialist digital marketing for NDIS providers in Brisbane, Logan, Ipswich, Gold Coast, and across Queensland. NDIS-compliant SEO, Google Ads, and web design that drives participant enquiries — without violating NDIS Commission guidelines.",
   longDescription: "Queensland has the highest concentration of NDIS participants outside NSW. Every day, participants and their plan managers in Logan, Ipswich, the Redlands, and Moreton Bay are searching Google for disability support providers — and finding your competitors first. Next Tab Agency builds NDIS-specific digital strategies that respect the NDIS Code of Conduct marketing rules, drive genuine enquiries from participants and carers, and grow your registered or unregistered provider business sustainably.",

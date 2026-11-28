@@ -79,6 +79,9 @@ const routes = [
   '/locations/logan-seo',
   '/locations/sunshine-coast-seo',
   '/locations/hobart-seo',
+  '/locations/ipswich-seo',
+  '/locations/toowoomba-seo',
+  '/services/web-design-logan',
   // General
   '/our-team',
   '/portfolio',

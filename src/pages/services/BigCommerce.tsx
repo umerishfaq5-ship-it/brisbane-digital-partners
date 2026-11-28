@@ -12,7 +12,7 @@ import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/compone
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title:       "BigCommerce Developer Brisbane | Enterprise eCommerce",
+  title:       "BigCommerce Development Brisbane",
   headline:    "Enterprise-grade e-commerce — built to scale",
   description: "BigCommerce is the platform of choice for Australian retailers and wholesalers who have outgrown Shopify or WooCommerce. We build high-performance BigCommerce stores with custom themes, headless architecture, and complex business rules that enterprise retail demands.",
   longDescription: "BigCommerce offers enterprise-level e-commerce features at a fraction of the cost of Magento — with native multi-currency, multi-storefront, and B2B wholesale capabilities that are built in, not bolted on. We build BigCommerce stores for Australian retailers who need advanced product catalogues, complex pricing rules, and the ability to sell across multiple channels (Amazon AU, eBay, Google Shopping). Our builds include headless BigCommerce implementations using Next.js for maximum performance, and migration services from Shopify, Magento, and Neto/Maropost.",

@@ -2,16 +2,27 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Video, CheckCircle2 } from "lucide-react";
+import { toast } from "sonner";
+import { submitLead } from "@/lib/leads";
 
 export default function LiveTeardownForm() {
   const [url, setUrl] = useState("");
+  const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState("");
+  const [sending, setSending] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (url.trim()) {
-      // In a real app, send to API. For now, show success.
+    if (!url.trim() || !email.trim()) return;
+    setSending(true);
+    try {
+      await submitLead({ website: url, email, phone, form: "Live Technical Teardown" }, "New Teardown Request - Next Tab");
       setSubmitted(true);
+    } catch {
+      toast.error("Something went wrong. Please call 0470 400 743 or try again.");
+    } finally {
+      setSending(false);
     }
   };
 
@@ -70,8 +81,27 @@ export default function LiveTeardownForm() {
                 onChange={(e) => setUrl(e.target.value)}
                 className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-accent"
               />
-              <Button type="submit" variant="hero-primary" size="lg" className="w-full rounded-xl">
-                Request Video Teardown <ArrowRight className="w-4 h-4 ml-2" />
+              <label htmlFor="teardown-email" className="sr-only">Your email</label>
+              <input
+                id="teardown-email"
+                type="email"
+                placeholder="Your email (we send the video here)"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-accent"
+              />
+              <label htmlFor="teardown-phone" className="sr-only">Your phone (optional)</label>
+              <input
+                id="teardown-phone"
+                type="tel"
+                placeholder="Phone (optional)"
+                value={phone}
+                onChange={(e) => setPhone(e.target.value)}
+                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-accent"
+              />
+              <Button type="submit" variant="hero-primary" size="lg" className="w-full rounded-xl" disabled={sending}>
+                {sending ? "Sending..." : "Request Video Teardown"} <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
             </div>
             <p className="text-xs text-white/50 text-center mt-4">

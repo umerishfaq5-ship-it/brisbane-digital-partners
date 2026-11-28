@@ -10,7 +10,7 @@
   ============================================================ -->
   <url>
     <loc>https://nexttabagency.com/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -244,7 +244,7 @@
   </url>
   <url>
     <loc>https://nexttabagency.com/services/linkedin-ads/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -308,13 +308,13 @@
   </url>
   <url>
     <loc>https://nexttabagency.com/services/magento-development/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://nexttabagency.com/services/maropost-neto/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -390,13 +390,13 @@
   </url>
   <url>
     <loc>https://nexttabagency.com/industry/ndis-digital-marketing/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nexttabagency.com/industry/saas-seo/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -413,7 +413,25 @@
   </url>
   <url>
     <loc>https://nexttabagency.com/locations/logan-seo/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nexttabagency.com/locations/ipswich-seo/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nexttabagency.com/locations/toowoomba-seo/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nexttabagency.com/services/web-design-logan/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

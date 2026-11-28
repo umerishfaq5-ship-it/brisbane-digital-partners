@@ -3,6 +3,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X, Video } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { toast } from "sonner";
+import { submitLead } from "@/lib/leads";
 
 const BlogLeadCapture = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -39,10 +41,22 @@ const BlogLeadCapture = () => {
     };
   }, [hasTriggered, trigger]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [website, setWebsite] = useState("");
+  const [email, setEmail] = useState("");
+  const [sending, setSending] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setIsOpen(false), 2800);
+    setSending(true);
+    try {
+      await submitLead({ website, email, form: "Blog Video Audit" }, "New Video Audit Request (Blog) - Next Tab");
+      setSubmitted(true);
+      setTimeout(() => setIsOpen(false), 2800);
+    } catch {
+      toast.error("Something went wrong. Please call 0470 400 743 or try again.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -103,23 +117,30 @@ const BlogLeadCapture = () => {
 
                   <form onSubmit={handleSubmit} className="space-y-3">
                     <Input
+                      id="blog-audit-url"
                       type="url"
-                      placeholder="🌐  Your Website URL (e.g. yourbusiness.com.au)"
+                      placeholder="🌐  Your Website URL (e.g. https://yourbusiness.com.au)"
                       required
+                      value={website}
+                      onChange={(e) => setWebsite(e.target.value)}
                       className="h-12 text-sm"
                     />
                     <Input
+                      id="blog-audit-email"
                       type="email"
                       placeholder="📧  Your Business Email"
                       required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
                       className="h-12 text-sm"
                     />
                     <Button
                       type="submit"
                       variant="accent"
+                      disabled={sending}
                       className="w-full h-12 text-base font-bold rounded-xl"
                     >
-                      Send Me My Free Video Audit →
+                      {sending ? "Sending..." : "Send Me My Free Video Audit →"}
                     </Button>
                   </form>
 

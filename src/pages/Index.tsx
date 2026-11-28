@@ -13,6 +13,7 @@ import SectionHeading from "@/components/SectionHeading";
 import heroBg from "@/assets/hero-bg.jpg";
 import SEO from "@/components/SEO";
 import ClientLogoStrip from "@/components/ClientLogoStrip";
+import { linkGroups } from "@/components/LocationLinksStrip";
 import AIInsightsPanel, { InsightDL, InsightList, InsightTable } from "@/components/AIInsightsPanel";
 
 const stagger = {
@@ -261,6 +262,26 @@ const Index = () => (
     </section>
 
     <ClientLogoStrip />
+
+    {/* ── Platforms & close-to-page-1 services ── */}
+    <section aria-labelledby="platforms-heading" className="py-14 md:py-16 border-b border-border/50">
+      <div className="container max-w-5xl">
+        <h2 id="platforms-heading" className="font-heading font-bold text-2xl md:text-3xl text-foreground text-center mb-2">Platforms we build on</h2>
+        <p className="text-muted-foreground text-sm text-center max-w-xl mx-auto mb-8">Online stores and websites on the platform that fits your business, plus the services that bring people to them.</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          {linkGroups.map((g) => (
+            <nav key={g.heading} aria-label={g.heading}>
+              <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-accent mb-3">{g.heading}</p>
+              <ul className="space-y-2">
+                {g.links.map((l) => (
+                  <li key={l.href}><Link to={l.href} className="text-sm font-medium text-foreground/80 hover:text-accent transition-colors">{l.label}</Link></li>
+                ))}
+              </ul>
+            </nav>
+          ))}
+        </div>
+      </div>
+    </section>
 
     {/* ── Animated Stats ── */}
     <section className="py-16 md:py-20 bg-primary text-primary-foreground relative overflow-hidden">
@@ -743,6 +764,8 @@ const Index = () => (
             { city: "Brisbane, QLD", href: "/locations/brisbane-seo/", desc: "Our home base — serving all of Greater Brisbane and Queensland.", badge: "Home Base" },
             { city: "Gold Coast, QLD", href: "/locations/gold-coast-seo/", desc: "SEO and Google Ads for thriving Gold Coast businesses." },
             { city: "Logan, QLD", href: "/locations/logan-seo/", desc: "Our home market — SEO for Beenleigh, Springwood and Logan businesses." },
+            { city: "Ipswich, QLD", href: "/locations/ipswich-seo/", desc: "SEO for Ipswich, Springfield and Ripley businesses." },
+            { city: "Toowoomba, QLD", href: "/locations/toowoomba-seo/", desc: "SEO for Toowoomba and the Darling Downs." },
             { city: "Sydney, NSW", href: "/locations/sydney-seo/", desc: "Digital agency services for Sydney businesses." },
             { city: "Melbourne, VIC", href: "/locations/melbourne-seo/", desc: "Full-service digital agency support for Melbourne businesses." },
             { city: "Perth, WA", href: "/locations/perth-seo/", desc: "Local SEO and paid ads for WA businesses looking to grow." },

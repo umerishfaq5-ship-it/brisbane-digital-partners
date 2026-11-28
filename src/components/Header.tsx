@@ -19,7 +19,7 @@ const seoMenu = {
       { label: "SEO Migrations",           href: "/services/seo-migration/",           desc: "Zero-loss website migrations" },
       { label: "Google Business Profile",  href: "/services/google-business-profile/", desc: "Map Pack & GBP optimisation" },
       { label: "SEO Consulting",           href: "/services/seo-consulting/",          desc: "Fractional Head of SEO" },
-      { label: "SEO Packages",             href: "/services/seo-packages/",            desc: "Local, Growth & Enterprise tiers" },
+      { label: "SEO Packages",             href: "/services/seo-packages/",            desc: "$750, $1,200 or $1,700 a month" },
     ]},
     { heading: "Platform SEO", items: [
       { label: "Shopify SEO",        href: "/services/shopify-seo/",        desc: "Fix Shopify SEO limitations" },
@@ -47,6 +47,7 @@ const webMenu = {
   label: "Web & Growth", href: "/services/web-development/",
   groups: [{ heading: "Web Development", items: [
     { label: "Custom Web Development", href: "/services/web-development/",         desc: "React, Next.js & modern frameworks" },
+    { label: "Web Design Logan",       href: "/services/web-design-logan/",        desc: "Small-business websites from $500" },
     { label: "Mobile App Development", href: "/services/mobile-apps/",             desc: "React Native iOS & Android" },
     { label: "WordPress",              href: "/services/wordpress-development/",   desc: "Custom themes & WooCommerce" },
     { label: "Shopify",                href: "/services/shopify-development/",     desc: "Shopify & Shopify Plus stores" },
@@ -82,6 +83,8 @@ const locationsMenu = {
     { label: "SEO Brisbane",       href: "/locations/brisbane-seo/",       desc: "Our home base - QLD experts" },
     { label: "SEO Gold Coast",     href: "/locations/gold-coast-seo/",     desc: "South-east QLD coverage" },
     { label: "SEO Logan & Beenleigh", href: "/locations/logan-seo/",          desc: "Our home market — Eagleby, Logan" },
+    { label: "SEO Ipswich",        href: "/locations/ipswich-seo/",        desc: "Springfield, Ripley & Redbank Plains" },
+    { label: "SEO Toowoomba",      href: "/locations/toowoomba-seo/",      desc: "Toowoomba & the Darling Downs" },
     { label: "SEO Sunshine Coast", href: "/locations/sunshine-coast-seo/", desc: "Noosa to Caloundra" },
     { label: "SEO Sydney",         href: "/locations/sydney-seo/",         desc: "NSW organic growth" },
     { label: "SEO Melbourne",      href: "/locations/melbourne-seo/",      desc: "VIC digital marketing" },
@@ -154,22 +157,18 @@ const Header = () => {
                 <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${openSilo === silo.label ? "rotate-180" : ""}`}/>
               </button>
 
-              <AnimatePresence>
-                {openSilo === silo.label && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 8 }} transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-                    className="absolute top-full left-0 mt-1 bg-card border border-border rounded-2xl shadow-xl overflow-hidden z-50"
+              <div
+                    className={`absolute top-full left-0 mt-1 bg-card border border-border rounded-2xl shadow-xl overflow-hidden z-50 transition-all duration-200 ${openSilo === silo.label ? "opacity-100 translate-y-0 visible" : "opacity-0 translate-y-2 invisible pointer-events-none"}`}
                     style={{ minWidth: silo.groups.length > 1 ? "600px" : "260px" }}
                     onMouseEnter={() => openMenu(silo.label)} onMouseLeave={scheduleClose}
-                    role="menu">
+                    role="menu" aria-hidden={openSilo !== silo.label}>
                     <div className={`grid ${silo.groups.length > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
                       {silo.groups.map((group) => (
                         <div key={group.heading} className="p-5">
                           <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-accent mb-3 px-1">{group.heading}</p>
                           <div className="space-y-0.5">
                             {group.items.map((item) => (
-                              <Link key={item.href} to={item.href} role="menuitem"
+                              <Link key={item.href} to={item.href} role="menuitem" tabIndex={openSilo === silo.label ? 0 : -1}
                                 className="block px-2 py-2 rounded-lg hover:bg-muted transition-colors group">
                                 <p className="text-[12px] font-semibold text-foreground group-hover:text-accent leading-tight">{item.label}</p>
                                 <p className="text-[10px] text-muted-foreground leading-tight mt-0.5">{item.desc}</p>
@@ -185,9 +184,7 @@ const Header = () => {
                         View all <ArrowRight className="w-3.5 h-3.5"/>
                       </Link>
                     </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              </div>
             </div>
           ))}
 

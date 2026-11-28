@@ -12,7 +12,7 @@ import LiveTeardownForm from "@/components/LiveTeardownForm";
 import LocationLinksStrip from "@/components/LocationLinksStrip";
 
 const service = {
-  title: "B2B & SaaS SEO Strategy",
+  title: "B2B SaaS SEO Agency",
   headline: "Organic Pipeline for Australian Tech Companies.",
   description: "Product-led SEO for Brisbane SaaS startups, B2B software companies, and technology businesses. We build organic acquisition engines that generate MQLs, not just traffic.",
   longDescription: "SaaS SEO is fundamentally different from traditional SEO. Your buyers aren't searching for your product — they're searching for the problem your product solves. A CFO searching 'automate expense reporting Australia' or 'accounts payable software Brisbane' isn't looking for a blog post — they're 2 weeks away from a purchase decision. Next Tab Agency builds SaaS-specific SEO strategies that target every stage of your buyer journey: bottom-of-funnel comparison pages, middle-of-funnel problem-aware content, and top-of-funnel thought leadership that compounds over time.",

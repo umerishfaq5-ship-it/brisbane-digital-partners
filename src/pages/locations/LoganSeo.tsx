@@ -47,7 +47,7 @@ const faqs = [
 const LoganSeo = () => (
   <Layout>
     <SEO
-      title="SEO Logan & Beenleigh | Local SEO Agency"
+      title="SEO Agency Logan & Beenleigh | Local SEO"
       description="Logan-based SEO and web design for Beenleigh, Eagleby, Springwood and Logan Central businesses. Google Maps rankings, more calls, no lock-in. Free SEO audit."
       canonical="/locations/logan-seo"
       faqs={faqs}
@@ -65,7 +65,7 @@ const LoganSeo = () => (
         <Link to="/" className="inline-flex items-center text-sm font-semibold text-accent mb-8 hover:text-accent/80 transition-colors"><ArrowLeft className="w-4 h-4 mr-2" /> Back to Home</Link>
         <div className="max-w-3xl">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 text-accent text-xs font-bold uppercase tracking-widest mb-6"><MapPin className="w-3 h-3" /> Eagleby, City of Logan, QLD</span>
-          <h1 id="hero-heading" className="font-heading font-bold text-4xl md:text-5xl leading-[1.1] text-primary-foreground mb-6">SEO Logan &amp; Beenleigh</h1>
+          <h1 id="hero-heading" className="font-heading font-bold text-4xl md:text-5xl leading-[1.1] text-primary-foreground mb-6">SEO Agency Logan &amp; Beenleigh</h1>
           <p className="text-xl md:text-2xl text-primary-foreground/80 font-medium leading-snug mb-6">Your local SEO team — right here in Logan.</p>
           <p className="text-lg text-primary-foreground/60 leading-relaxed max-w-2xl">We help Logan tradies, clinics, shops and service businesses show up in Google Maps and search results when locals in Beenleigh, Springwood or Browns Plains look for what you do.</p>
           <div className="flex flex-wrap gap-4 mt-8">
@@ -97,7 +97,7 @@ const LoganSeo = () => (
 
     <section className="py-20 md:py-28 relative overflow-hidden"><div className="absolute inset-0 pattern-dots" /><div className="container max-w-5xl relative z-10"><SectionHeading eyebrow="What's Included" title="Logan SEO service" /><ul className="grid sm:grid-cols-2 gap-4">{features.map((f, i) => (<motion.li key={f} initial={fadeUp.hidden} whileInView={fadeUp.visible} viewport={{ once: true }} transition={{ delay: i * 0.05 }} className="flex items-start gap-4 p-5 rounded-xl border border-border bg-card"><CheckCircle className="w-5 h-5 text-accent shrink-0 mt-0.5" /><p className="text-sm text-foreground leading-relaxed">{f}</p></motion.li>))}</ul></div></section>
 
-    <section className="surface-warm py-12"><div className="container max-w-5xl"><p className="text-xs font-bold uppercase tracking-widest text-accent mb-6 text-center">Popular Services in Logan</p><div className="flex flex-wrap gap-3 justify-center">{[{ label: "Local SEO", href: "/services/local-seo/" }, { label: "Google Business Profile", href: "/services/google-business-profile/" }, { label: "SEO for Tradies", href: "/industry/seo-for-tradies/" }, { label: "Web Design", href: "/services/web-development/" }, { label: "Google Ads", href: "/services/ppc-google-ads/" }, { label: "SEO Packages", href: "/services/seo-packages/" }].map((l) => (<Link key={l.href} to={l.href} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-border bg-card text-sm font-semibold text-foreground hover:border-accent hover:text-accent transition-colors">{l.label} <ArrowRight className="w-3.5 h-3.5" /></Link>))}</div></div></section>
+    <section className="surface-warm py-12"><div className="container max-w-5xl"><p className="text-xs font-bold uppercase tracking-widest text-accent mb-6 text-center">Popular Services in Logan</p><div className="flex flex-wrap gap-3 justify-center">{[{ label: "Local SEO", href: "/services/local-seo/" }, { label: "Google Business Profile", href: "/services/google-business-profile/" }, { label: "SEO for Tradies", href: "/industry/seo-for-tradies/" }, { label: "Web Design Logan", href: "/services/web-design-logan/" }, { label: "SEO Ipswich", href: "/locations/ipswich-seo/" }, { label: "Google Ads", href: "/services/ppc-google-ads/" }, { label: "SEO Packages", href: "/services/seo-packages/" }].map((l) => (<Link key={l.href} to={l.href} className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-border bg-card text-sm font-semibold text-foreground hover:border-accent hover:text-accent transition-colors">{l.label} <ArrowRight className="w-3.5 h-3.5" /></Link>))}</div></div></section>
 
     <section className="py-20 md:py-28 bg-muted/30"><div className="container max-w-3xl"><SectionHeading eyebrow="FAQs" title="Logan SEO questions answered" /><div className="space-y-4">{faqs.map((faq, i) => (<motion.div key={faq.q} initial={fadeUp.hidden} whileInView={fadeUp.visible} viewport={{ once: true }} transition={{ delay: i * 0.08 }} className="card-premium rounded-2xl p-6"><h3 className="font-heading font-semibold text-foreground mb-2">{faq.q}</h3><p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p></motion.div>))}</div></div></section>
     <section className="py-20 md:py-28"><div className="container"><LiveTeardownForm /></div></section>

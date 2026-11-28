@@ -106,6 +106,7 @@ import HeavenOnMainstreet from "./pages/portfolio/HeavenOnMainstreet.tsx";
 import InstitutionalScalper from "./pages/portfolio/InstitutionalScalper.tsx";
 import MarkhorAutoCare from "./pages/portfolio/MarkhorAutoCare.tsx";
 import DemoSite from "./pages/demos/DemoSite.tsx";
+import AreaPage from "./pages/locations/AreaPage.tsx";
 import MyFitnessCoach from "./pages/portfolio/MyFitnessCoach.tsx";
 
 const queryClient = new QueryClient();
@@ -185,6 +186,9 @@ const App = () => (
             <Route path="/locations/logan-seo" element={<LoganSeo />} />
             <Route path="/locations/sunshine-coast-seo" element={<SunshineCoastSeo />} />
             <Route path="/locations/hobart-seo" element={<HobartSeo />} />
+            <Route path="/locations/ipswich-seo" element={<AreaPage id="ipswich" />} />
+            <Route path="/locations/toowoomba-seo" element={<AreaPage id="toowoomba" />} />
+            <Route path="/services/web-design-logan" element={<AreaPage id="webDesignLogan" />} />
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/portfolio/my-fitness-coach"         element={<MyFitnessCoach />} />
             <Route path="/portfolio/circle-it"                element={<CircleIt />} />
